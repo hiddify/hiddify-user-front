@@ -101,7 +101,7 @@
     "Copied": "Copiado",
     "Refresh": "Atualizar",
     "Could not look up your IP": "Não foi possível consultar seu IP",
-    "Install the panel as an app": "Instale o painel como app",
+    "Install the Panel as an App": "Instale o painel como app",
     "Your device": "Seu dispositivo",
     "In Safari, tap the ••• button in the bar at the bottom": "No Safari, toque no botão ••• na barra de baixo",
     "Tap Share": "Toque em Compartilhar",
@@ -122,5 +122,8 @@
     "The bot shows your account: traffic and days left": "O bot mostra sua conta: tráfego e dias restantes",
     "Open your user panel from the bot at any time": "Abra o painel de usuário pelo bot quando quiser",
     "Later": "Depois",
-    "Read More": "Ler mais"
+    "Read More": "Ler mais",
+    "Add to Home Screen": "Adicionar à tela inicial",
+    "Open your page from your phone's home screen, like an app.": "Abra sua página pela tela inicial do celular, como um app.",
+    "Not now": "Agora não"
 }

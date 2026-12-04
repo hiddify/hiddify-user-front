@@ -101,7 +101,7 @@
     "Copied": "已复制",
     "Refresh": "刷新",
     "Could not look up your IP": "无法查询你的 IP",
-    "Install the panel as an app": "将面板安装为应用",
+    "Install the Panel as an App": "将面板安装为应用",
     "Your device": "您的设备",
     "In Safari, tap the ••• button in the bar at the bottom": "在 Safari 中，轻点底部栏的 ••• 按钮",
     "Tap Share": "轻点“共享”",
@@ -122,5 +122,8 @@
     "The bot shows your account: traffic and days left": "机器人会显示您的账户：流量和剩余天数",
     "Open your user panel from the bot at any time": "随时从机器人打开用户面板",
     "Later": "稍后",
-    "Read More": "阅读更多"
+    "Read More": "阅读更多",
+    "Add to Home Screen": "添加到主屏幕",
+    "Open your page from your phone's home screen, like an app.": "像应用一样，从手机主屏幕打开你的页面。",
+    "Not now": "暂不"
 }
