@@ -6,7 +6,7 @@
   "DoH": "DoH",
   "Speed test": "Արագության թեստ",
   "Temporary Short Link": "Ժամանակավոր կարճ հղում",
-  "Please open this link in a browser; it will expire in 5 minutes for security reasons.": "Խնդրում ենք բացել այս հղումը զննարկչում. անվտանգության նկատառումներով այն կլրանա 5 րոպեում։",
+  "Please open this link in a browser; it will expire in 10 minutes for security reasons.": "Խնդրում ենք բացել այս հղումը զննարկչում. անվտանգության նկատառումներով այն կլրանա 10 րոպեում։",
   "Welcome": "Բարի գալուստ",
   "Remaining Traffic": "Մնացած թրաֆիկ",
   "Remaining time": "Մնացած ժամանակ",

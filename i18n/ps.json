@@ -6,7 +6,7 @@
   "DoH": "DoH",
   "Speed test": "د سرعت ازموینه",
   "Temporary Short Link": "لنډ موقتي لینک",
-  "Please open this link in a browser; it will expire in 5 minutes for security reasons.": "مهرباني وکړئ دا لینک په براوزر کې پرانیزئ؛ د امنیتي دلایلو له امله به په 5 دقیقو کې پای ته ورسیږي.",
+  "Please open this link in a browser; it will expire in 10 minutes for security reasons.": "مهرباني وکړئ دا لینک په براوزر کې پرانیزئ؛ د امنیتي دلایلو له امله به په 10 دقیقو کې پای ته ورسیږي.",
   "Welcome": "ښه راغلاست",
   "Remaining Traffic": "پاتې ټرافیک",
   "Remaining time": "پاتې وخت",

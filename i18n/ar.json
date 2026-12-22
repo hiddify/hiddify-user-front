@@ -6,7 +6,7 @@
   "DoH": "DoH",
   "Speed test": "اختبار السرعة",
   "Temporary Short Link": "رابط قصير مؤقت",
-  "Please open this link in a browser; it will expire in 5 minutes for security reasons.": "يرجى فتح هذا الرابط في متصفح؛ ستنتهي صلاحيته خلال 5 دقائق لأسباب أمنية.",
+  "Please open this link in a browser; it will expire in 10 minutes for security reasons.": "يرجى فتح هذا الرابط في متصفح؛ ستنتهي صلاحيته خلال 10 دقائق لأسباب أمنية.",
   "Welcome": "مرحبًا",
   "Remaining Traffic": "حركة المرور المتبقية",
   "Remaining time": "الوقت المتبقي",

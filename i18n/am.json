@@ -6,7 +6,7 @@
   "DoH": "DoH",
   "Speed test": "የፍጥነት ሙከራ",
   "Temporary Short Link": "ጊዜያዊ አጭር ሊንክ",
-  "Please open this link in a browser; it will expire in 5 minutes for security reasons.": "እባክዎ ይህን ሊንክ በአሳሽ ውስጥ ይክፈቱ፤ ለደህንነት ሲባል በ5 ደቂቃዎች ውስጥ ጊዜው ያበቃል።",
+  "Please open this link in a browser; it will expire in 10 minutes for security reasons.": "እባክዎ ይህን ሊንክ በአሳሽ ውስጥ ይክፈቱ፤ ለደህንነት ሲባል በ10 ደቂቃዎች ውስጥ ጊዜው ያበቃል።",
   "Welcome": "እንኳን ደህና መጡ",
   "Remaining Traffic": "የቀረ ዳታ",
   "Remaining time": "የቀረ ጊዜ",
