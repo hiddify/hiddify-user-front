@@ -6,7 +6,7 @@
   "DoH": "DoH",
   "Speed test": "Перевірка швидкості",
   "Temporary Short Link": "Тимчасове коротке посилання",
-  "Please open this link in a browser; it will expire in 5 minutes for security reasons.": "Будь ласка, відкрийте це посилання в браузері; з міркувань безпеки воно дійсне 5 хвилин.",
+  "Please open this link in a browser; it will expire in 10 minutes for security reasons.": "Будь ласка, відкрийте це посилання в браузері; з міркувань безпеки воно дійсне 10 хвилин.",
   "Welcome": "Ласкаво просимо",
   "Remaining Traffic": "Залишок трафіку",
   "Remaining time": "Залишок часу",

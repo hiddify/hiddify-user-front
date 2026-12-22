@@ -6,7 +6,7 @@
   "DoH": "DoH",
   "Speed test": "속도 테스트",
   "Temporary Short Link": "임시 단축 링크",
-  "Please open this link in a browser; it will expire in 5 minutes for security reasons.": "브라우저에서 이 링크를 여세요. 보안을 위해 5분 후 만료됩니다.",
+  "Please open this link in a browser; it will expire in 10 minutes for security reasons.": "브라우저에서 이 링크를 여세요. 보안을 위해 10분 후 만료됩니다.",
   "Welcome": "환영합니다",
   "Remaining Traffic": "남은 트래픽",
   "Remaining time": "남은 시간",

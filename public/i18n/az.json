@@ -6,7 +6,7 @@
   "DoH": "DoH",
   "Speed test": "Sürət testi",
   "Temporary Short Link": "Müvəqqəti qısa keçid",
-  "Please open this link in a browser; it will expire in 5 minutes for security reasons.": "Zəhmət olmasa bu keçidi brauzerdə açın; təhlükəsizlik səbəbindən 5 dəqiqədən sonra müddəti bitəcək.",
+  "Please open this link in a browser; it will expire in 10 minutes for security reasons.": "Zəhmət olmasa bu keçidi brauzerdə açın; təhlükəsizlik səbəbindən 10 dəqiqədən sonra müddəti bitəcək.",
   "Welcome": "Xoş gəldiniz",
   "Remaining Traffic": "Qalan trafik",
   "Remaining time": "Qalan vaxt",

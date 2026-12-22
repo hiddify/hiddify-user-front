@@ -6,7 +6,7 @@
   "DoH": "DoH",
   "Speed test": "Test de vitesse",
   "Temporary Short Link": "Lien court temporaire",
-  "Please open this link in a browser; it will expire in 5 minutes for security reasons.": "Veuillez ouvrir ce lien dans un navigateur ; il expirera dans 5 minutes pour des raisons de sécurité.",
+  "Please open this link in a browser; it will expire in 10 minutes for security reasons.": "Veuillez ouvrir ce lien dans un navigateur ; il expirera dans 10 minutes pour des raisons de sécurité.",
   "Welcome": "Bienvenue",
   "Remaining Traffic": "Trafic restant",
   "Remaining time": "Temps restant",
