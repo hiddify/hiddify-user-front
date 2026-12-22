@@ -114,7 +114,7 @@ const ShareLinks: React.FC<propsTypes> = ({ isModalOpen }) => {
             <div className='flex flex-col gap-3'>
                 <Text fontSize='base' fontWeight='regular' className='text-[#212529]'>{t('Temporary Short Link')}</Text>
                 <Text fontSize='xs' fontWeight='regular' className='text-[#212529]'>
-                    {t('Please open this link in a browser; it will expire in 5 minutes for security reasons.')}
+                    {t('Please open this link in a browser; it will expire in 10 minutes for security reasons.')}
                 </Text>
             </div>
             <PanelLinkInput 

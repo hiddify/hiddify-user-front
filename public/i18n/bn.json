@@ -6,7 +6,7 @@
   "DoH": "DoH",
   "Speed test": "স্পিড টেস্ট",
   "Temporary Short Link": "অস্থায়ী সংক্ষিপ্ত লিংক",
-  "Please open this link in a browser; it will expire in 5 minutes for security reasons.": "অনুগ্রহ করে এই লিংকটি একটি ব্রাউজারে খুলুন; নিরাপত্তার কারণে এটি 5 মিনিটে মেয়াদোত্তীর্ণ হবে।",
+  "Please open this link in a browser; it will expire in 10 minutes for security reasons.": "অনুগ্রহ করে এই লিংকটি একটি ব্রাউজারে খুলুন; নিরাপত্তার কারণে এটি 10 মিনিটে মেয়াদোত্তীর্ণ হবে।",
   "Welcome": "স্বাগতম",
   "Remaining Traffic": "বাকি ট্রাফিক",
   "Remaining time": "বাকি সময়",
